@@ -36,7 +36,7 @@
         }
         {
           event = [ "FileType" ];
-          pattern = [ "nix" ];
+          pattern = [ "nix" "json" ];
           command = "setlocal shiftwidth=2 tabstop=2 softtabstop=2 expandtab";
         }
       ];
