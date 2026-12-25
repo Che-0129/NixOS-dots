@@ -55,7 +55,7 @@
         ];
         defaultProvider = "openrouter";
         defaultModel = "deepseek/deepseek-v4.1-flash-1214";
-        defaultThinkingLevel = "low";
+        defaultThinkingLevel = "off";
         packages = [
           "git:github.com/Che-0129/pi-floor"
           "npm:@juicesharp/rpiv-ask-user-question"
