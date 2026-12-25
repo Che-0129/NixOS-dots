@@ -5,8 +5,10 @@
       enable = true;
       colorschemes.onenord.enable = true;
       defaultEditor = true;
-      nixpkgs.config.allowUnfree = true;
-      nixpkgs.source = pkgs.path;
+      nixpkgs = {
+        config.allowUnfree = true;
+        source = pkgs.path;
+      };
       opts = {
         autoindent = true;
         autoread = true;
@@ -91,6 +93,7 @@
               enable = true;
               installCargo = true;
               installRustc = true;
+              settings.imports.granularity.group = "item";
             };
           };
         };
